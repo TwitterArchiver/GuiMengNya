@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2122156981368811553",
+    "created_at": "2026-11-16T16:01:19.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T17:01:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122359369686040895"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1902568136450424832",
+          "start": 0,
+          "username": "aoim33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122359369686040895",
+    "in_reply_to_user_id": "1902568136450424832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122156981368811553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aoim33 买个der"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2122156974343385088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNqhkVa8AAjTeX.jpg",
+        "width": 862
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2122156981368811553",
+        "created_at": "2026-11-16T16:01:19.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T17:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122359369686040895"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1902568136450424832",
+              "start": 0,
+              "username": "aoim33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122359369686040895",
+        "in_reply_to_user_id": "1902568136450424832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122156981368811553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aoim33 买个der"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122156974343385088"
+          ]
+        },
+        "author_id": "1902568136450424832",
+        "conversation_id": "2122156981368811553",
+        "created_at": "2026-11-16T02:37:06.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122156981368811553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wT33poHrLc",
+              "end": 49,
+              "expanded_url": "https://x.com/aoim33/status/2122156981368811553/photo/1",
+              "media_key": "3_2122156974343385088",
+              "start": 26,
+              "url": "https://t.co/wT33poHrLc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122156981368811553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122156974343385088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 585,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "当我听说有人要贷款给对象买车买房 be like： https://t.co/wT33poHrLc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2122359369686040895",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10562,
+          "following_count": 697,
+          "like_count": 11375,
+          "listed_count": 28,
+          "media_count": 2662,
+          "tweet_count": 5085
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T03:49:39.000Z",
+        "description": "🧊 / 打音游但不混圈 / @supernovaArcaea / 和我聊天: aoimsmi@outlook.com / 高中学段教师 / 雀魂 maimai arcaea 新手 / 🇬🇧 🇯🇵 / Discord 服务器 ⬇️ / 另一个我 @aoim31 / 原神 zzz 復帰勢 / 长期招收英日语生",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 14,
+                "username": "supernovaArcaea"
+              },
+              {
+                "end": 129,
+                "start": 122,
+                "username": "aoim31"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/Zfy3pmUCuB",
+                "end": 23,
+                "expanded_url": "https://discord.gg/Zfy3pmUCuB",
+                "start": 0,
+                "url": "https://t.co/eE8boRLny7"
+              }
+            ]
+          }
+        },
+        "id": "1902568136450424832",
+        "is_identity_verified": true,
+        "location": "杭州 / 温州 / 上海",
+        "most_recent_tweet_id": "2122342113753129269",
+        "name": "Aoi M",
+        "pinned_tweet_id": "2067301620720030139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902568136450424832/1792763350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113628750877528064/V_ewJ9nY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7516,
+          "following_count": 3598,
+          "like_count": 75754,
+          "listed_count": 24,
+          "media_count": 4988,
+          "tweet_count": 18624
+        },
+        "url": "https://t.co/eE8boRLny7",
+        "username": "aoim33",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

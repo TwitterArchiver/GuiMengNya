@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132386874161524736"
+      ]
+    },
+    "author_id": "1685499489493323776",
+    "conversation_id": "2132402212567400858",
+    "created_at": "2026-12-14T09:08:00.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T10:08:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132402212567400858"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/OQwTn9hpQl",
+          "end": 56,
+          "expanded_url": "https://x.com/GuiMengNya/status/2132402212567400858/photo/1",
+          "media_key": "3_2132386874161524736",
+          "start": 33,
+          "url": "https://t.co/OQwTn9hpQl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132402212567400858",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132386874161524736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "以下书暂时不收：《深入理解计算机系统》\n这下传统编程真要完蛋了） https://t.co/OQwTn9hpQl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1773,
+        "media_key": "3_2132386874161524736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZfCkG4acAAPoR6.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132386874161524736"
+          ]
+        },
+        "author_id": "1685499489493323776",
+        "conversation_id": "2132402212567400858",
+        "created_at": "2026-12-14T09:08:00.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:08:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132402212567400858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OQwTn9hpQl",
+              "end": 56,
+              "expanded_url": "https://x.com/GuiMengNya/status/2132402212567400858/photo/1",
+              "media_key": "3_2132386874161524736",
+              "start": 33,
+              "url": "https://t.co/OQwTn9hpQl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132402212567400858",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132386874161524736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "以下书暂时不收：《深入理解计算机系统》\n这下传统编程真要完蛋了） https://t.co/OQwTn9hpQl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2132402212567400858",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10496,
+          "following_count": 707,
+          "like_count": 11399,
+          "listed_count": 26,
+          "media_count": 2698,
+          "tweet_count": 5133
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

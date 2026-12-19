@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2128412745641156692",
+    "created_at": "2026-12-03T09:16:10.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T10:16:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128418004094583008"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "791237440644141056",
+          "start": 0,
+          "username": "muihbb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128418004094583008",
+    "in_reply_to_user_id": "791237440644141056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128412745641156692",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@muihbb 又续上了😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1250,
+        "media_key": "3_2128412735394533376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmkGySb0AAmgaP.jpg",
+        "width": 716
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2128412745641156692",
+        "created_at": "2026-12-03T09:16:10.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:16:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128418004094583008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "791237440644141056",
+              "start": 0,
+              "username": "muihbb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128418004094583008",
+        "in_reply_to_user_id": "791237440644141056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128412745641156692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@muihbb 又续上了😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128412735394533376"
+          ]
+        },
+        "author_id": "791237440644141056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Google - AI",
+              "id": "10050907858",
+              "name": "Google - AI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2128412745641156692",
+        "created_at": "2026-12-03T08:55:17.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:55:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128412745641156692"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uUebq2PrDQ",
+              "end": 129,
+              "expanded_url": "https://x.com/muihbb/status/2128412745641156692/photo/1",
+              "media_key": "3_2128412735394533376",
+              "start": 106,
+              "url": "https://t.co/uUebq2PrDQ"
+            },
+            {
+              "display_url": "x.com/muihbb/status/…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/muihbb/status/2128299368897970554",
+              "start": 130,
+              "url": "https://t.co/Inpk2IwHay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128412745641156692",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128412735394533376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 2224,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128299368897970554",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "半场开香槟了，两个号都被杀了，退了我几百里拉，既然这样，我就更新一下最新的土区ios 的sku替换模版，强行开通了。反正一样是2949里拉的，Googlt AI Ultra 30TB。默认映射已更新，实测可用。 https://t.co/uUebq2PrDQ https://t.co/Inpk2IwHay"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2128418004094583008",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10514,
+          "following_count": 692,
+          "like_count": 11383,
+          "listed_count": 27,
+          "media_count": 2681,
+          "tweet_count": 5112
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-26T11:18:01.000Z",
+        "description": "AI羊毛交流群：https://t.co/Ku8dqutkU8\n个人通知频道：https://t.co/bF51BH7Tfx",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/muihbb",
+                "end": 31,
+                "expanded_url": "http://t.me/muihbb",
+                "start": 8,
+                "url": "https://t.co/Ku8dqutkU8"
+              },
+              {
+                "display_url": "t.me/muihbb_chn",
+                "end": 62,
+                "expanded_url": "https://t.me/muihbb_chn",
+                "start": 39,
+                "url": "https://t.co/bF51BH7Tfx"
+              }
+            ]
+          }
+        },
+        "id": "791237440644141056",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128416549820391572",
+        "name": "muihbb",
+        "pinned_tweet_id": "2122555923956908492",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980230188123181056/lYAtVZi3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4962,
+          "following_count": 1265,
+          "like_count": 787,
+          "listed_count": 17,
+          "media_count": 186,
+          "tweet_count": 1257
+        },
+        "url": "",
+        "username": "muihbb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

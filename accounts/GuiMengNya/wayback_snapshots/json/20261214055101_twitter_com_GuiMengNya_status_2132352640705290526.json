@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2132295515459166369",
+    "created_at": "2026-12-14T05:51:01.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T06:51:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132352640705290526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2025449860363943938",
+          "start": 0,
+          "username": "TECH_BRIXTON_AI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132352640705290526",
+    "in_reply_to_user_id": "2025449860363943938",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132295515459166369",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TECH_BRIXTON_AI Claude"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1168,
+        "media_key": "3_2132295508257538048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdvd6XaAAAjjHV.jpg",
+        "width": 784
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2132295515459166369",
+        "created_at": "2026-12-14T05:51:01.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:51:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132352640705290526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2025449860363943938",
+              "start": 0,
+              "username": "TECH_BRIXTON_AI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132352640705290526",
+        "in_reply_to_user_id": "2025449860363943938",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132295515459166369",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TECH_BRIXTON_AI Claude"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132295508257538048"
+          ]
+        },
+        "author_id": "2025449860363943938",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10030020714",
+              "name": "The Design Doctors"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364236",
+              "name": "Dell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          }
+        ],
+        "conversation_id": "2132295515459166369",
+        "created_at": "2026-12-14T02:04:01.000Z",
+        "display_text_range": [
+          0,
+          256
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T03:04:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132295515459166369"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 199,
+              "id": "2025449860363943938",
+              "start": 183,
+              "username": "TECH_BRIXTON_AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OcRI7Zt9Ns",
+              "end": 280,
+              "expanded_url": "https://x.com/TECH_BRIXTON_AI/status/2132295515459166369/photo/1",
+              "media_key": "3_2132295508257538048",
+              "start": 257,
+              "url": "https://t.co/OcRI7Zt9Ns"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132295515459166369",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132295508257538048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 13558,
+          "like_count": 195,
+          "quote_count": 1,
+          "reply_count": 149,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "Claude Pro 1 Year Giveaway! 🚨\n\nClaude Opus 5.5\n5x More Usage\nClaude Code + Projects + Research\nArtifacts, Design &amp; Docs\nMicrosoft 365 + Chrome Integration\n\nTo Enter:👇\n1️⃣ Follow (@TECH_BRIXTON_AI )for DM.\n2️⃣ Like + Comment “ Claude ”\n\n⏳ 24 Hours Only. https://t.co/OcRI7Zt9Ns"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2132352640705290526",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10497,
+          "following_count": 708,
+          "like_count": 11397,
+          "listed_count": 26,
+          "media_count": 2696,
+          "tweet_count": 5132
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-22T05:58:49.000Z",
+        "description": "AI Educator | AI, Tech Tools & Digital Skills | Helping Creators & Businesses Grow | DM.💌",
+        "id": "2025449860363943938",
+        "is_identity_verified": false,
+        "location": "Australia",
+        "most_recent_tweet_id": "2132341955921424440",
+        "name": "BRIXTON_AI",
+        "pinned_tweet_id": "2132295515459166369",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025449860363943938/1794154893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109691040089399296/pjkxlLW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11091,
+          "following_count": 32,
+          "like_count": 40326,
+          "listed_count": 27,
+          "media_count": 262,
+          "tweet_count": 27458
+        },
+        "url": "",
+        "username": "TECH_BRIXTON_AI",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

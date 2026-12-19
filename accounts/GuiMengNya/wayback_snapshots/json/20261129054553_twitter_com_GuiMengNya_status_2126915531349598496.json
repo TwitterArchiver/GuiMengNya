@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126915360297451520",
+        "3_2126915360469528576"
+      ]
+    },
+    "author_id": "1685499489493323776",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2126915531349598496",
+    "created_at": "2026-11-29T05:45:53.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:45:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126915531349598496"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jZfz8mAz4X",
+          "end": 51,
+          "expanded_url": "https://x.com/GuiMengNya/status/2126915531349598496/photo/1",
+          "media_key": "3_2126915360297451520",
+          "start": 28,
+          "url": "https://t.co/jZfz8mAz4X"
+        },
+        {
+          "display_url": "pic.x.com/jZfz8mAz4X",
+          "end": 51,
+          "expanded_url": "https://x.com/GuiMengNya/status/2126915531349598496/photo/2",
+          "media_key": "3_2126915360469528576",
+          "start": 28,
+          "url": "https://t.co/jZfz8mAz4X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126915531349598496",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "3_2126915360297451520"
+      },
+      {
+        "media_key": "3_2126915360469528576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Grok Bot Hangzhou Meetup!!! https://t.co/jZfz8mAz4X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2126915360297451520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRSQFXaAAAIWT7.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2126915360469528576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRSQGAbsAAIjFU.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126915360297451520",
+            "3_2126915360469528576"
+          ]
+        },
+        "author_id": "1685499489493323776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2126915531349598496",
+        "created_at": "2026-11-29T05:45:53.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:45:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126915531349598496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jZfz8mAz4X",
+              "end": 51,
+              "expanded_url": "https://x.com/GuiMengNya/status/2126915531349598496/photo/1",
+              "media_key": "3_2126915360297451520",
+              "start": 28,
+              "url": "https://t.co/jZfz8mAz4X"
+            },
+            {
+              "display_url": "pic.x.com/jZfz8mAz4X",
+              "end": 51,
+              "expanded_url": "https://x.com/GuiMengNya/status/2126915531349598496/photo/2",
+              "media_key": "3_2126915360469528576",
+              "start": 28,
+              "url": "https://t.co/jZfz8mAz4X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126915531349598496",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2126915360297451520"
+          },
+          {
+            "media_key": "3_2126915360469528576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Grok Bot Hangzhou Meetup!!! https://t.co/jZfz8mAz4X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2126915531349598496",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10513,
+          "following_count": 691,
+          "like_count": 11375,
+          "listed_count": 28,
+          "media_count": 2676,
+          "tweet_count": 5104
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

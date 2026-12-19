@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2128855090052087971",
+    "created_at": "2026-12-05T08:21:23.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T09:21:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129128992120938892"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1400390484967690241",
+          "start": 0,
+          "username": "LuBtc888"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129128992120938892",
+    "in_reply_to_user_id": "1400390484967690241",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128855090052087971",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LuBtc888 粥批狂喜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1109,
+        "media_key": "3_2128755988752900097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrcSwsaIAEwLbQ.jpg",
+        "width": 941
+      },
+      {
+        "height": 1249,
+        "media_key": "3_2128756025738309632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrcU6easAA4u8h.jpg",
+        "width": 687
+      },
+      {
+        "height": 491,
+        "media_key": "3_2128756191325224960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrcejVagAAeGj2.png",
+        "width": 737
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2128855090052087971",
+        "created_at": "2026-12-05T08:21:23.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T09:21:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129128992120938892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1400390484967690241",
+              "start": 0,
+              "username": "LuBtc888"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129128992120938892",
+        "in_reply_to_user_id": "1400390484967690241",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128855090052087971",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuBtc888 粥批狂喜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128755988752900097",
+            "3_2128756025738309632",
+            "3_2128756191325224960"
+          ]
+        },
+        "author_id": "1400390484967690241",
+        "conversation_id": "2128855090052087971",
+        "created_at": "2026-12-04T14:13:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128855090052087971"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dsKzP70mzE",
+              "end": 164,
+              "expanded_url": "https://x.com/LuBtc888/status/2128855090052087971/photo/1",
+              "media_key": "3_2128755988752900097",
+              "start": 141,
+              "url": "https://t.co/dsKzP70mzE"
+            },
+            {
+              "display_url": "pic.x.com/dsKzP70mzE",
+              "end": 164,
+              "expanded_url": "https://x.com/LuBtc888/status/2128855090052087971/photo/2",
+              "media_key": "3_2128756025738309632",
+              "start": 141,
+              "url": "https://t.co/dsKzP70mzE"
+            },
+            {
+              "display_url": "pic.x.com/dsKzP70mzE",
+              "end": 164,
+              "expanded_url": "https://x.com/LuBtc888/status/2128855090052087971/photo/3",
+              "media_key": "3_2128756191325224960",
+              "start": 141,
+              "url": "https://t.co/dsKzP70mzE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128855090052087971",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128755988752900097"
+          },
+          {
+            "media_key": "3_2128756025738309632"
+          },
+          {
+            "media_key": "3_2128756191325224960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "人类历史上第一个拥有2个子宫和4条腿的女人，甚至还生了5个孩子，这究竟发生了什么？\n\n1868年5月12日，美国田纳西州农妇南希顺利生下一个女婴，接生医生掀开襁褓一看，吓得当场跌坐在地。\n\n这个名叫默特尔·科尔宾的女婴，从腰部以下居然长出了两个并排的骨盆，臀部下面垂着整整四条腿。\n\n医学检查发现，她属于极其罕见的“双臀畸形”，相当于在母体发育早期，\n\n另一名未成形的双胞胎妹妹从腰部以下融合在了她身上。\n\n更令人震惊的是，默特尔不仅拥有四条脚掌、两套完整的消化排泄系统，\n\n体内竟然还长着两个独立的子宫和两套女性生殖器官。\n\n她外侧两条粗壮的大腿可以正常站立行走，\n\n而夹在中间的两条瘦小内侧腿虽然只有三根脚趾且无法承重，却能随着她的意识自由踢动。\n\n为了补贴贫穷的家用，父亲在默特尔十三岁那年带她加入了马戏团“畸形秀”，\n\n她每次登台都会给四条腿穿上同款条纹长袜和皮鞋。\n\n凭借优雅清秀的容貌与四条腿的惊人反差，默特尔瞬间红遍全美，\n\n周薪高达四百五十美元，在十九世纪末堪称天文数字般的巨富。\n\n十九岁那年，拥有巨额财富的默特尔毅然退出舞台，嫁给了年轻英俊的医生詹姆斯·克林顿·比克内尔，过上了平静的家庭生活。\n\n令全世界医学界跌破眼镜的是，婚后不久默特尔居然真的怀孕了，\n\n而且经过医生检查，胎儿就孕育在她右侧的子宫里。\n\n怀孕期间她一度因为剧烈高烧险些丧命，在医疗团队紧急会诊下，她最终平安生下了一名完全健康的正常女婴。\n\n在随后的十几年里，默特尔的左右两个子宫轮流受孕，一共为丈夫生下了四女一男整整五个四肢健全的正常孩子。\n\n晚年她与丈夫和五个子女在得克萨斯州安享富足生活，直到1928年六十岁时因链球菌皮肤感染病逝，\n\n家人为防盗墓贼偷走遗体做标本，特意用水泥彻底封死了她的墓穴。\n\n很难想象，在那张泛黄的维多利亚时代全家福黑白照片里。\n\n这位裙摆下露出四只小皮鞋、曾被当成马戏团怪物围观的奇女子，\n\n竟用自己双倍的身体孕育出了一个无比圆满的大家庭。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1991,
+          "impression_count": 3854273,
+          "like_count": 4412,
+          "quote_count": 74,
+          "reply_count": 59,
+          "retweet_count": 280
+        },
+        "reply_settings": "everyone",
+        "text": "人类历史上第一个拥有2个子宫和4条腿的女人，甚至还生了5个孩子，这究竟发生了什么？\n\n1868年5月12日，美国田纳西州农妇南希顺利生下一个女婴，接生医生掀开襁褓一看，吓得当场跌坐在地。\n\n这个名叫默特尔·科尔宾的女婴，从腰部以下居然长出了两个并排的骨盆，臀部下面垂着整整四条腿。 https://t.co/dsKzP70mzE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2129128992120938892",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10509,
+          "following_count": 694,
+          "like_count": 11382,
+          "listed_count": 27,
+          "media_count": 2686,
+          "tweet_count": 5118
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-03T09:54:53.000Z",
+        "description": "加密投研｜财经投资｜热点新闻 ｜历史纪要",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/LuBtc8",
+                "end": 23,
+                "expanded_url": "http://t.me/LuBtc8",
+                "start": 0,
+                "url": "https://t.co/WgqN6FG2cG"
+              }
+            ]
+          }
+        },
+        "id": "1400390484967690241",
+        "is_identity_verified": false,
+        "location": "宣发合作👉",
+        "most_recent_tweet_id": "2129124520581898718",
+        "name": "0x鸣人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1400390484967690241/1744195271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913942129623359488/fN9ecUe6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136687,
+          "following_count": 2383,
+          "like_count": 2146,
+          "listed_count": 659,
+          "media_count": 3974,
+          "tweet_count": 11377
+        },
+        "url": "https://t.co/WgqN6FG2cG",
+        "username": "LuBtc888",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

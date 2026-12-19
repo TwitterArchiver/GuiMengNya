@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2133249231041319345",
+    "created_at": "2026-12-16T17:18:14.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:18:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133250360961618039"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2133250360961618039",
+    "in_reply_to_user_id": "1685499489493323776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133249231041319345",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "软硬件全是Neon写的，包括焊接步骤与调试也是他在指导我做，这个时代真的是想法和思路比技术变得越来越重要，人人从生产者变成创造者"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3962,
+        "height": 1080,
+        "media_key": "13_2133249178662789121",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133249178662789121/img/iJ9psfJn8i37D9UL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133249178662789121/vid/avc1/640x360/vxmcweThZAM7FQ1L.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133249178662789121/vid/avc1/1920x1080/4jt7BWM6t6N5FlO7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133249178662789121/pl/78_5awTcj1TDe0B_.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133249178662789121/vid/avc1/1280x720/eerVcIR9YNWBr1uE.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133249178662789121/vid/avc1/480x270/H5sWUwfUMZu-HliS.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 602,
+        "media_key": "3_2133249206538166272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrS2dUXYAA1mXJ.jpg",
+        "width": 1225
+      },
+      {
+        "height": 1707,
+        "media_key": "3_2133249214427561984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrS26tWAAA7Y00.jpg",
+        "width": 1280
+      },
+      {
+        "height": 270,
+        "media_key": "3_2133249223894155264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZrS3d-WwAAkpzI.jpg",
+        "width": 752
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2133249231041319345",
+        "created_at": "2026-12-16T17:18:14.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133250360961618039"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133250360961618039",
+        "in_reply_to_user_id": "1685499489493323776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133249231041319345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "软硬件全是Neon写的，包括焊接步骤与调试也是他在指导我做，这个时代真的是想法和思路比技术变得越来越重要，人人从生产者变成创造者"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133249178662789121",
+            "3_2133249206538166272",
+            "3_2133249214427561984",
+            "3_2133249223894155264"
+          ]
+        },
+        "author_id": "1685499489493323776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133249231041319345",
+        "created_at": "2026-12-16T17:13:45.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:13:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133249231041319345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y6wEtJl5YQ",
+              "end": 88,
+              "expanded_url": "https://x.com/GuiMengNya/status/2133249231041319345/video/1",
+              "media_key": "13_2133249178662789121",
+              "start": 65,
+              "url": "https://t.co/y6wEtJl5YQ"
+            },
+            {
+              "display_url": "pic.x.com/y6wEtJl5YQ",
+              "end": 88,
+              "expanded_url": "https://x.com/GuiMengNya/status/2133249231041319345/photo/2",
+              "media_key": "3_2133249206538166272",
+              "start": 65,
+              "url": "https://t.co/y6wEtJl5YQ"
+            },
+            {
+              "display_url": "pic.x.com/y6wEtJl5YQ",
+              "end": 88,
+              "expanded_url": "https://x.com/GuiMengNya/status/2133249231041319345/photo/3",
+              "media_key": "3_2133249214427561984",
+              "start": 65,
+              "url": "https://t.co/y6wEtJl5YQ"
+            },
+            {
+              "display_url": "pic.x.com/y6wEtJl5YQ",
+              "end": 88,
+              "expanded_url": "https://x.com/GuiMengNya/status/2133249231041319345/photo/4",
+              "media_key": "3_2133249223894155264",
+              "start": 65,
+              "url": "https://t.co/y6wEtJl5YQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133249231041319345",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133249178662789121"
+          },
+          {
+            "media_key": "3_2133249206538166272"
+          },
+          {
+            "media_key": "3_2133249214427561984"
+          },
+          {
+            "media_key": "3_2133249223894155264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一点也不质疑AI For EDA了\n我一个完全没接触过硬件的人全程拿Gemini4 Neon就做了个这个出来，简直是令人瘫坐眩晕 https://t.co/y6wEtJl5YQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2133250360961618039",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10564,
+          "following_count": 710,
+          "like_count": 11409,
+          "listed_count": 26,
+          "media_count": 2702,
+          "tweet_count": 5139
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

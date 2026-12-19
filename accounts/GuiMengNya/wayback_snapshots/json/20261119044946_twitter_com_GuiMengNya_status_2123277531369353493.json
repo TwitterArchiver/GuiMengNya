@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1685499489493323776",
+    "conversation_id": "2123277531369353493",
+    "created_at": "2026-11-19T04:49:46.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:49:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123277531369353493"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/uu_remote/stat…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/uu_remote/status/2123265407423516753",
+          "start": 39,
+          "url": "https://t.co/hrWORmd9CU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123277531369353493",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123265407423516753",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "意料之中的属于是\n9.9每月的我很乐意支持\n但是全球远控价格属实有一点... https://t.co/hrWORmd9CU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2123263820860968960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdZMg7bUAARny8.jpg",
+        "width": 1620
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2123263820361830400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdZMfEbEAA_RF6.jpg",
+        "width": 1620
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2123263820739342336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdZMgebcAANqEE.jpg",
+        "width": 1620
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2123263820688973825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdZMgSa4AEUMzr.jpg",
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1685499489493323776",
+        "conversation_id": "2123277531369353493",
+        "created_at": "2026-11-19T04:49:46.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:49:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123277531369353493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/uu_remote/stat…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/uu_remote/status/2123265407423516753",
+              "start": 39,
+              "url": "https://t.co/hrWORmd9CU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123277531369353493",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123265407423516753",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "意料之中的属于是\n9.9每月的我很乐意支持\n但是全球远控价格属实有一点... https://t.co/hrWORmd9CU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123263820860968960",
+            "3_2123263820361830400",
+            "3_2123263820739342336",
+            "3_2123263820688973825"
+          ]
+        },
+        "author_id": "1935589483417939970",
+        "conversation_id": "2123265407423516753",
+        "created_at": "2026-11-19T04:01:36.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:01:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123265407423516753"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 53,
+              "start": 46,
+              "tag": "网易UU远程"
+            },
+            {
+              "end": 59,
+              "start": 54,
+              "tag": "会员权益"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uNKVfnn6dM",
+              "end": 83,
+              "expanded_url": "https://x.com/uu_remote/status/2123265407423516753/photo/1",
+              "media_key": "3_2123263820860968960",
+              "start": 60,
+              "url": "https://t.co/uNKVfnn6dM"
+            },
+            {
+              "display_url": "pic.x.com/uNKVfnn6dM",
+              "end": 83,
+              "expanded_url": "https://x.com/uu_remote/status/2123265407423516753/photo/2",
+              "media_key": "3_2123263820361830400",
+              "start": 60,
+              "url": "https://t.co/uNKVfnn6dM"
+            },
+            {
+              "display_url": "pic.x.com/uNKVfnn6dM",
+              "end": 83,
+              "expanded_url": "https://x.com/uu_remote/status/2123265407423516753/photo/3",
+              "media_key": "3_2123263820739342336",
+              "start": 60,
+              "url": "https://t.co/uNKVfnn6dM"
+            },
+            {
+              "display_url": "pic.x.com/uNKVfnn6dM",
+              "end": 83,
+              "expanded_url": "https://x.com/uu_remote/status/2123265407423516753/photo/4",
+              "media_key": "3_2123263820688973825",
+              "start": 60,
+              "url": "https://t.co/uNKVfnn6dM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123265407423516753",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123263820860968960"
+          },
+          {
+            "media_key": "3_2123263820361830400"
+          },
+          {
+            "media_key": "3_2123263820739342336"
+          },
+          {
+            "media_key": "3_2123263820688973825"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 10124,
+          "like_count": 90,
+          "quote_count": 18,
+          "reply_count": 45,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "UU远程 VIP 服务即将上线\n基础远控持续免费，老用户享年卡五折，折合单月约 9.9 元\n#网易UU远程 #会员权益 https://t.co/uNKVfnn6dM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T03:56:30.000Z",
+        "description": "「查无此人」/ 心安之处即是家 / 见证人类多样性(但不键政) / 愿你出游半生，归来仍是少年 / 故里蓝鸢 / 日常号@Revsoul_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "Revsoul_"
+              }
+            ]
+          }
+        },
+        "id": "1685499489493323776",
+        "is_identity_verified": true,
+        "location": "就在你的心里(｡･ω･｡)ﾉ♡",
+        "most_recent_tweet_id": "2123277531369353493",
+        "name": "归梦",
+        "pinned_tweet_id": "2013963163507843479",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685499489493323776/1755691960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918058755155214339/2xDmLUwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10547,
+          "following_count": 697,
+          "like_count": 11384,
+          "listed_count": 28,
+          "media_count": 2667,
+          "tweet_count": 5094
+        },
+        "url": "",
+        "username": "GuiMengNya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T06:44:39.000Z",
+        "description": "流畅可靠，就是好用！\n基础远控免费丨不限次数时长，无需排队\n产品建议/Bug反馈等，欢迎投递至uuyc@188.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "uuyc.163.com",
+                "end": 23,
+                "expanded_url": "http://uuyc.163.com",
+                "start": 0,
+                "url": "https://t.co/mGdwyHSm2g"
+              }
+            ]
+          }
+        },
+        "id": "1935589483417939970",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123267052681228725",
+        "name": "网易UU远程",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935589483417939970/1795059182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935589759323123712/yTYwehdF_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6525,
+          "following_count": 0,
+          "like_count": 15,
+          "listed_count": 10,
+          "media_count": 16,
+          "tweet_count": 203
+        },
+        "url": "https://t.co/mGdwyHSm2g",
+        "username": "uu_remote",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
